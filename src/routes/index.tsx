@@ -630,9 +630,6 @@ function ProjectCard({
             alt={project.imageAlt}
             className="absolute inset-0 h-full w-full object-contain p-2"
           />
-          <span className="absolute bottom-3 right-3 rounded-full border-2 border-ink bg-card/90 px-3 py-1 text-xs font-bold shadow-[2px_2px_0_0_var(--ink)]">
-            replaceable preview
-          </span>
         </div>
 
         <div className="p-8 md:col-span-3 [direction:ltr]">
@@ -738,9 +735,6 @@ function Experience() {
                   {x.image && (
                     <div className="relative aspect-[4/3] overflow-hidden border-b-2 border-ink">
                       <img src={x.image} alt={x.imageAlt} className="h-full w-full object-cover object-center" />
-                      <span className="absolute bottom-3 right-3 rounded-full border-2 border-ink bg-card/90 px-3 py-1 text-xs font-bold shadow-[2px_2px_0_0_var(--ink)]">
-                        replaceable preview
-                      </span>
                     </div>
                   )}
                   <div className="p-6">
@@ -791,9 +785,6 @@ function Achievements() {
               {a.image && (
                 <div className="relative aspect-[4/3] overflow-hidden border-b-2 border-ink">
                   <img src={a.image} alt={a.imageAlt} className="h-full w-full object-cover object-center" />
-                  <span className="absolute bottom-3 right-3 rounded-full border-2 border-ink bg-card/90 px-3 py-1 text-xs font-bold shadow-[2px_2px_0_0_var(--ink)]">
-                    replaceable preview
-                  </span>
                 </div>
               )}
               <div className="relative p-6">
