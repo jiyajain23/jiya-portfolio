@@ -484,12 +484,13 @@ function About() {
             <p className="text-lg leading-relaxed">
               I&apos;m a Computer Science undergrad at{" "}
               <span className="hand text-2xl text-coral">MSIT, New Delhi</span>{" "}
-              obsessed with turning messy real-world data into models that
-              actually work. Currently red-teaming LLMs, tokenizing aviation
-              reports, and shipping small internet things on the side.
+              focused on building machine learning systems and AI-powered
+              applications that solve real-world problems. Currently working
+              across RAG pipelines, adversarial LLM detection, and full-stack
+              AI products.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
-              {["ML", "NLP", "LLM safety", "FastAPI", "9.22 CGPA"].map((t) => (
+              {["ML", "NLP", "LLM safety", "RAG", "FastAPI", "9.19 CGPA"].map((t) => (
                 <span key={t} className="sticker bg-lime">
                   {t}
                 </span>
@@ -622,29 +623,16 @@ function ProjectCard({
     >
       <div className={`grid gap-0 md:grid-cols-5 ${flip ? "" : "md:[direction:rtl]"}`}>
         <div
-          className={`relative flex min-h-[240px] items-center justify-center overflow-hidden ${bg[project.color as Color]} p-8 md:col-span-2 [direction:ltr]`}
+          className={`relative m-4 aspect-[4/3] overflow-hidden rounded-2xl border-2 border-ink bg-card md:col-span-2 md:m-5 md:self-center [direction:ltr]`}
         >
-          <motion.div
-            animate={{ y: [0, -10, 0], rotate: [0, 6, -4, 0] }}
-            transition={{ duration: 6, repeat: Infinity }}
-            className="text-[8rem] leading-none drop-shadow-[4px_4px_0_var(--ink)]"
-          >
-            {project.emoji}
-          </motion.div>
-          <div className="pointer-events-none absolute inset-0">
-            {[0, 1, 2, 3].map((k) => (
-              <motion.div
-                key={k}
-                className="absolute h-3 w-3 rounded-full border-2 border-ink bg-card"
-                style={{
-                  left: `${15 + k * 22}%`,
-                  top: `${20 + (k % 2) * 55}%`,
-                }}
-                animate={{ y: [0, -12, 0] }}
-                transition={{ duration: 2 + k * 0.3, repeat: Infinity, delay: k * 0.2 }}
-              />
-            ))}
-          </div>
+          <img
+            src={project.image}
+            alt={project.imageAlt}
+            className="absolute inset-0 h-full w-full object-contain p-2"
+          />
+          <span className="absolute bottom-3 right-3 rounded-full border-2 border-ink bg-card/90 px-3 py-1 text-xs font-bold shadow-[2px_2px_0_0_var(--ink)]">
+            replaceable preview
+          </span>
         </div>
 
         <div className="p-8 md:col-span-3 [direction:ltr]">
@@ -746,7 +734,16 @@ function Experience() {
                 />
               </div>
               <div className={`w-full md:w-[46%] ${i % 2 === 0 ? "md:pr-8" : "md:pl-8"}`}>
-                <div className={`neo-card neo-card-hover ${bg[x.color as Color]} p-6`}>
+                <div className={`neo-card neo-card-hover ${bg[x.color as Color]} overflow-hidden`}>
+                  {x.image && (
+                    <div className="relative aspect-[4/3] overflow-hidden border-b-2 border-ink">
+                      <img src={x.image} alt={x.imageAlt} className="h-full w-full object-cover object-center" />
+                      <span className="absolute bottom-3 right-3 rounded-full border-2 border-ink bg-card/90 px-3 py-1 text-xs font-bold shadow-[2px_2px_0_0_var(--ink)]">
+                        replaceable preview
+                      </span>
+                    </div>
+                  )}
+                  <div className="p-6">
                   <p className="hand text-lg">{x.period}</p>
                   <h3 className="font-display text-2xl font-bold">{x.role}</h3>
                   <p className="font-semibold">
@@ -760,6 +757,7 @@ function Experience() {
                       </li>
                     ))}
                   </ul>
+                  </div>
                 </div>
               </div>
             </motion.div>
@@ -788,20 +786,30 @@ function Achievements() {
             <motion.div
               key={a.title}
               whileHover={{ y: -6, rotate: -1 }}
-              className={`neo-card ${bg[a.color as Color]} relative overflow-hidden p-6`}
+              className={`neo-card ${bg[a.color as Color]} relative overflow-hidden`}
             >
-              <div className="absolute -right-4 -top-4 text-7xl opacity-80">{a.badge}</div>
-              <Trophy className="h-6 w-6" />
-              <h4 className="mt-3 font-display text-xl font-bold">{a.title}</h4>
-              <p className="hand text-lg">{a.period}</p>
-              <p className="mt-2 text-sm">{a.note}</p>
-              {a.details.length > 0 && (
-                <ul className="mt-3 space-y-1 text-xs">
-                  {a.details.map((d) => (
-                    <li key={d}>· {d}</li>
-                  ))}
-                </ul>
+              {a.image && (
+                <div className="relative aspect-[4/3] overflow-hidden border-b-2 border-ink">
+                  <img src={a.image} alt={a.imageAlt} className="h-full w-full object-cover object-center" />
+                  <span className="absolute bottom-3 right-3 rounded-full border-2 border-ink bg-card/90 px-3 py-1 text-xs font-bold shadow-[2px_2px_0_0_var(--ink)]">
+                    replaceable preview
+                  </span>
+                </div>
               )}
+              <div className="relative p-6">
+                <div className="absolute -right-4 -top-4 text-7xl opacity-80">{a.badge}</div>
+                <Trophy className="h-6 w-6" />
+                <h4 className="mt-3 font-display text-xl font-bold">{a.title}</h4>
+                <p className="hand text-lg">{a.period}</p>
+                <p className="mt-2 text-sm">{a.note}</p>
+                {a.details.length > 0 && (
+                  <ul className="mt-3 space-y-1 text-xs">
+                    {a.details.map((d) => (
+                      <li key={d}>· {d}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             </motion.div>
           ))}
         </div>

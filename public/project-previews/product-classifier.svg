@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#A9E8FA"/>
+  <circle cx="1040" cy="112" r="142" fill="#D7F6FF"/>
+  <path d="M0 590c206-66 335-45 504 14 185 64 395 38 696-39v155H0V590Z" fill="#79D8F2"/>
+  <rect x="109" y="82" width="982" height="556" rx="30" fill="#FFFDF7" stroke="#181818" stroke-width="8"/>
+  <path d="M109 112c0-16.569 13.431-30 30-30h922c16.569 0 30 13.431 30 30v54H109v-54Z" fill="#F2F1E9" stroke="#181818" stroke-width="8"/>
+  <circle cx="150" cy="122" r="9" fill="#FF7770"/>
+  <circle cx="181" cy="122" r="9" fill="#FFD95C"/>
+  <circle cx="212" cy="122" r="9" fill="#77D6A4"/>
+  <rect x="263" y="104" width="430" height="36" rx="18" fill="#E2E0D7"/>
+  <text x="150" y="222" fill="#181818" font-family="Arial,sans-serif" font-size="32" font-weight="700">Product image classifier</text>
+  <text x="150" y="255" fill="#68665E" font-family="Arial,sans-serif" font-size="18">Upload an image to predict its category</text>
+  <rect x="150" y="288" width="384" height="264" rx="20" fill="#EAF8FC" stroke="#181818" stroke-width="3"/>
+  <rect x="199" y="324" width="286" height="173" rx="14" fill="#D2EAF0"/>
+  <path d="m250 465 65-77 49 52 38-41 54 66H250Z" fill="#8FC7D7" stroke="#181818" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="408" cy="359" r="20" fill="#FFD95C" stroke="#181818" stroke-width="3"/>
+  <rect x="577" y="288" width="472" height="264" rx="20" fill="#FFFDF7" stroke="#181818" stroke-width="3"/>
+  <text x="608" y="330" fill="#181818" font-family="Arial,sans-serif" font-size="20" font-weight="700">PREDICTION RESULTS</text>
+  <text x="608" y="373" fill="#68665E" font-family="Arial,sans-serif" font-size="16">Top category</text>
+  <rect x="608" y="390" width="408" height="52" rx="13" fill="#D6F28A"/>
+  <text x="628" y="424" fill="#181818" font-family="Arial,sans-serif" font-size="21" font-weight="700">Home &amp; Kitchen</text>
+  <text x="608" y="477" fill="#68665E" font-family="Arial,sans-serif" font-size="15">Confidence</text>
+  <rect x="608" y="493" width="408" height="16" rx="8" fill="#E4E1D8"/>
+  <rect x="608" y="493" width="296" height="16" rx="8" fill="#70CDE7"/>
+  <rect x="150" y="575" width="353" height="35" rx="17.5" fill="#FFF2A6"/>
+  <text x="170" y="599" fill="#181818" font-family="Arial,sans-serif" font-size="16" font-weight="700">PLACEHOLDER — replace with project image</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#FFBBDD"/>
+  <circle cx="1010" cy="150" r="148" fill="#FFD8EA"/>
+  <path d="M0 722c212-85 413-26 610 34 221 68 390 19 590-54v198H0V722Z" fill="#F99AC8"/>
+  <rect x="102" y="76" width="996" height="748" rx="34" fill="#FFFDF8" stroke="#181818" stroke-width="8"/>
+  <path d="M102 110c0-18.778 15.222-34 34-34h928c18.778 0 34 15.222 34 34v68H102v-68Z" fill="#F8EFF4" stroke="#181818" stroke-width="8"/>
+  <circle cx="147" cy="124" r="10" fill="#FF7770"/>
+  <circle cx="181" cy="124" r="10" fill="#FFD95C"/>
+  <circle cx="215" cy="124" r="10" fill="#77D6A4"/>
+  <rect x="274" y="106" width="438" height="36" rx="18" fill="#E9DEE6"/>
+  <text x="151" y="241" fill="#181818" font-family="Arial,sans-serif" font-size="36" font-weight="700">Women building with AI</text>
+  <text x="151" y="283" fill="#6C5B67" font-family="Arial,sans-serif" font-size="20">A community for learning, sharing, and growing together</text>
+  <rect x="151" y="327" width="898" height="328" rx="26" fill="#FFF4FA" stroke="#181818" stroke-width="3"/>
+  <path d="M600 399v145M420 471h360M473 420l254 103M727 420 473 523" stroke="#C9AFE0" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="600" cy="472" r="82" fill="#FFD95C" stroke="#181818" stroke-width="4"/>
+  <circle cx="600" cy="443" r="23" fill="#181818"/>
+  <path d="M558 514c5-31 21-46 42-46s37 15 42 46" fill="#181818"/>
+  <circle cx="420" cy="471" r="59" fill="#A9E8FA" stroke="#181818" stroke-width="4"/>
+  <circle cx="420" cy="451" r="17" fill="#181818"/>
+  <path d="M389 500c4-22 15-33 31-33s27 11 31 33" fill="#181818"/>
+  <circle cx="780" cy="471" r="59" fill="#D6F28A" stroke="#181818" stroke-width="4"/>
+  <circle cx="780" cy="451" r="17" fill="#181818"/>
+  <path d="M749 500c4-22 15-33 31-33s27 11 31 33" fill="#181818"/>
+  <circle cx="473" cy="420" r="50" fill="#E8E1FF" stroke="#181818" stroke-width="4"/>
+  <circle cx="473" cy="403" r="15" fill="#181818"/>
+  <path d="M447 445c4-19 13-28 26-28s22 9 26 28" fill="#181818"/>
+  <circle cx="727" cy="420" r="50" fill="#FFC5B8" stroke="#181818" stroke-width="4"/>
+  <circle cx="727" cy="403" r="15" fill="#181818"/>
+  <path d="M701 445c4-19 13-28 26-28s22 9 26 28" fill="#181818"/>
+  <rect x="207" y="697" width="242" height="58" rx="29" fill="#D6F28A" stroke="#181818" stroke-width="3"/>
+  <text x="251" y="734" fill="#181818" font-family="Arial,sans-serif" font-size="19" font-weight="700">Women in STEM</text>
+  <rect x="478" y="697" width="242" height="58" rx="29" fill="#E8E1FF" stroke="#181818" stroke-width="3"/>
+  <text x="535" y="734" fill="#181818" font-family="Arial,sans-serif" font-size="19" font-weight="700">ML cohort</text>
+  <rect x="749" y="697" width="242" height="58" rx="29" fill="#FFD5E4" stroke="#181818" stroke-width="3"/>
+  <text x="806" y="734" fill="#181818" font-family="Arial,sans-serif" font-size="19" font-weight="700">Peer learning</text>
+</svg>
